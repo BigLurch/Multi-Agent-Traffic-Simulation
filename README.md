@@ -186,4 +186,3 @@ Systemet visar hur ett multi-agent-system kan användas för att simulera trafik
 Genom att dela upp ansvar mellan olika agenter blir systemet mer modulärt, testbart och realistiskt.
 
 ---
-# Multi-Agent-Traffic-Simulation
